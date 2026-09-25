@@ -37,87 +37,34 @@ function App() {
 
   const projects = [
     {
-      title: "JPMorgan Chase & Co. Job Simulation",
-      subtitle: "Software Engineering Virtual Experience",
-      date: "July 2026",
+      title: "AgentOps & Observability",
+      subtitle: "Local Admission Information Agent",
+      date: "Ongoing",
       description: [
-        "Built a Spring Boot backend application through a hands-on software engineering simulation.",
-        "Integrated Apache Kafka for asynchronous transaction processing and messaging workflows.",
-        "Implemented transaction validation, persistence using Spring Data JPA with an H2 database, and external REST API integration.",
-        "Developed a REST controller exposing a GET endpoint for retrieving user account balances."
+        "Building a fully offline RAG admission agent using Qwen via Ollama with FAISS/ChromaDB for institutional document retrieval.",
+        "Implementing agent tracing, groundedness, token usage, stage latency, Grafana/Loki monitoring, and SLO-based failure alerting."
       ],
-      tags: ["Spring Boot", "Java", "Kafka", "REST API", "JPA"],
-      github: "#"
+      tags: ["RAG", "Qwen", "Ollama", "FAISS", "ChromaDB", "Grafana", "Loki"]
     },
     {
       title: "MediMind",
       subtitle: "AI Clinical Decision Support System",
+      date: "Mar 2026",
+      description: [
+        "Built an AI pipeline using BioBERT and scispaCy for clinical entity extraction and XGBoost for disease-risk prediction.",
+        "Integrated LLMs for clinical report summarization and designed the pipeline for extensibility across medical specialties."
+      ],
+      tags: ["BioBERT", "scispaCy", "XGBoost", "LLMs"]
+    },
+    {
+      title: "Personal Finance Expense Predictor",
+      subtitle: "ML Regression System",
       date: "2026",
       description: [
-        "Addressed clinicians spending excessive time manually reviewing dense, unstructured patient reports.",
-        "Parsed medical reports with PyMuPDF; extracted clinical entities using BioBERT and scispaCy.",
-        "Predicted disease risks via XGBoost; generated concise clinical summaries using LLMs.",
-        "Modular pipeline architecture enables plug-and-play scalability across medical specialties."
+        "Built an ML regression system using scikit-learn with temporal feature engineering and one-hot encoding for expense prediction.",
+        "Compared Linear Regression, Decision Tree, and Random Forest models and deployed predictions through an interactive Streamlit dashboard."
       ],
-      tags: ["Python", "BioBERT", "scispaCy", "XGBoost", "PyMuPDF", "LLMs"],
-      github: "#"
-    },
-    {
-      title: "Campus Compass",
-      subtitle: "Lost & Found Platform",
-      date: "2026",
-      description: [
-        "Solved the lack of a centralised, trackable system for reporting and reclaiming lost items on campus.",
-        "Full-stack app with JWT auth, photo uploads, and a live status board.",
-        "Designed 5-table relational schema with 11 REST endpoints and optimised JOIN queries."
-      ],
-      tags: ["Node.js", "Express.js", "MySQL", "JWT"],
-      github: "#"
-    },
-    {
-      title: "Abhaya",
-      subtitle: "Smart Emergency Safety App",
-      date: "2025",
-      description: [
-        "Tackled the absence of a fast, accessible emergency response tool for individuals in unsafe situations.",
-        "One-tap SOS alerts with real-time GPS tracking visualised on interactive Leaflet.js maps.",
-        "Live trip-sharing with guardians and crowd-sourced unsafe-zone reporting for proactive safety awareness."
-      ],
-      tags: ["HTML", "CSS", "JavaScript", "Leaflet.js"],
-      github: "#"
-    },
-    {
-      title: "Peltier-Based Smart Face Mask",
-      subtitle: "Automated Thermal Control",
-      date: "2025",
-      description: [
-        "Designed and developed a smart face mask integrating a Peltier module and sensors to enable automated temperature control.",
-        "Focused on improving user comfort under varying environmental conditions through real-time thermal regulation."
-      ],
-      tags: ["Hardware", "Sensors", "Innovation"],
-      github: "#"
-    },
-    {
-      title: "VR-Based Tourism Experience",
-      subtitle: "Samsung PRISM Ideathon Finalist",
-      date: "2025",
-      description: [
-        "Led and coordinated a 5-member team to design a VR-based tourism solution enabling virtual travel experiences.",
-        "Focused on improving accessibility for physically challenged individuals and enhancing learning for school students."
-      ],
-      tags: ["VR", "Team Leadership"],
-      github: "#"
-    },
-    {
-      title: "Tourism Planning Application",
-      subtitle: "Curated Travel for Goa",
-      date: "2024",
-      description: [
-        "Developed an application that plans daily itineraries and travel packages based on trip duration and user preferences.",
-        "Enabled users to organize activities, optimize daily schedules, and explore curated tourism packages for Goa."
-      ],
-      tags: ["Web Dev", "Planning Algorithm"],
-      github: "#"
+      tags: ["scikit-learn", "Streamlit", "Regression", "Python"]
     }
   ];
 
@@ -165,7 +112,7 @@ function App() {
                 Akshada B
               </h1>
               <p style={{ fontSize: '1.2rem', color: 'var(--text-secondary)', marginBottom: '2.5rem', maxWidth: '600px' }}>
-                Computer Science undergraduate with experience in AI/ML, backend, and full-stack development. Skilled in Java, Python, Spring Boot, Node.js, REST APIs, and machine learning, with a strong interest in building scalable software solutions.
+                Computer Science undergraduate focused on AI/ML and intelligent software systems, with hands-on experience building RAG pipelines, LLM applications, machine learning models, and backend services. Skilled in Python, Java, vector databases, LLM tooling, and observability, with a strong interest in reliable AI systems.
               </p>
               <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
                 <a href="#projects" onClick={(e) => { e.preventDefault(); scrollTo('projects'); }} className="btn btn-primary">
@@ -227,23 +174,23 @@ function App() {
             <div className="skills-grid">
               <div className="glass-panel">
                 <h3 style={{ marginBottom: '1rem', borderBottom: '1px solid var(--border-color)', paddingBottom: '0.5rem' }}>Languages</h3>
-                <p style={{ color: 'var(--text-secondary)' }}>C++, Java, Python, C, JavaScript</p>
+                <p style={{ color: 'var(--text-secondary)' }}>Python, Java, C++, C, JavaScript</p>
               </div>
               <div className="glass-panel">
-                <h3 style={{ marginBottom: '1rem', borderBottom: '1px solid var(--border-color)', paddingBottom: '0.5rem' }}>Frameworks</h3>
-                <p style={{ color: 'var(--text-secondary)' }}>Spring Boot, Node.js, Express.js, Kafka, REST APIs</p>
+                <h3 style={{ marginBottom: '1rem', borderBottom: '1px solid var(--border-color)', paddingBottom: '0.5rem' }}>AI/ML</h3>
+                <p style={{ color: 'var(--text-secondary)' }}>RAG, LLMs, Qwen, Ollama, scikit-learn, BioBERT, scispaCy, XGBoost, NLP</p>
               </div>
               <div className="glass-panel">
-                <h3 style={{ marginBottom: '1rem', borderBottom: '1px solid var(--border-color)', paddingBottom: '0.5rem' }}>AI & ML</h3>
-                <p style={{ color: 'var(--text-secondary)' }}>BioBERT, scispaCy, XGBoost, LLMs, n8n</p>
+                <h3 style={{ marginBottom: '1rem', borderBottom: '1px solid var(--border-color)', paddingBottom: '0.5rem' }}>AI Infrastructure</h3>
+                <p style={{ color: 'var(--text-secondary)' }}>FAISS, ChromaDB, OpenTelemetry, Grafana, Loki, Streamlit</p>
               </div>
               <div className="glass-panel">
-                <h3 style={{ marginBottom: '1rem', borderBottom: '1px solid var(--border-color)', paddingBottom: '0.5rem' }}>Databases & Tools</h3>
-                <p style={{ color: 'var(--text-secondary)' }}>MySQL, H2, JPA, Git, Maven, PyMuPDF, phpMyAdmin</p>
+                <h3 style={{ marginBottom: '1rem', borderBottom: '1px solid var(--border-color)', paddingBottom: '0.5rem' }}>Backend</h3>
+                <p style={{ color: 'var(--text-secondary)' }}>Spring Boot, Node.js, Express.js, REST APIs, Apache Kafka</p>
               </div>
               <div className="glass-panel" style={{ gridColumn: '1 / -1' }}>
-                <h3 style={{ marginBottom: '1rem', borderBottom: '1px solid var(--border-color)', paddingBottom: '0.5rem' }}>Core Concepts</h3>
-                <p style={{ color: 'var(--text-secondary)' }}>OOP, DSA, DBMS</p>
+                <h3 style={{ marginBottom: '1rem', borderBottom: '1px solid var(--border-color)', paddingBottom: '0.5rem' }}>Data, Tools & Core Concepts</h3>
+                <p style={{ color: 'var(--text-secondary)' }}>Pandas, NumPy, MySQL, H2, JPA, Git, Maven, PyMuPDF, DSA, OOP</p>
               </div>
             </div>
           </div>
@@ -262,9 +209,6 @@ function App() {
                         <h3 style={{ fontSize: '1.4rem', marginBottom: '0.25rem' }}>{project.title}</h3>
                         <p style={{ color: 'var(--text-primary)', fontSize: '0.9rem', fontWeight: 500 }}>{project.subtitle}</p>
                       </div>
-                      <a href={project.github} target="_blank" rel="noreferrer" style={{ color: 'var(--text-secondary)' }} className="hover-white" title="View on GitHub">
-                        <FaGithub size={20} />
-                      </a>
                     </div>
                     <p style={{ color: 'var(--text-secondary)', fontSize: '0.8rem', marginBottom: '1.5rem' }}>{project.date}</p>
                     <ul style={{ paddingLeft: '1.2rem', color: 'var(--text-secondary)', fontSize: '0.9rem', marginBottom: '1.5rem' }}>
