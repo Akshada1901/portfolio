@@ -41,14 +41,10 @@ function App() {
       subtitle: "Local Admission Information Agent — Research Project",
       date: "2026",
       description: [
-        "Designed and experimentally evaluated a production-grade, privacy-safe AI agent for Indian university admission guidance, with a core research focus on whether native observability (AgentOps) improves operational transparency, failure diagnosis, and deployment accountability.",
-        "Built a RAG pipeline ingesting official PDFs, CSVs, and Excel documents into a 1,176-chunk FAISS index using Sentence Transformers; orchestrated via FastAPI calling a local Qwen 2.5 LLM through Ollama.",
-        "Enforced an 11-step trace contract with a cascading span hierarchy using the OpenTelemetry Python SDK, exported via a Dockerized OTel Collector to Grafana Tempo.",
-        "Ran controlled A/B experiments showing AgentOps ON reduced MTTR from minutes/hours to under 60 seconds via automated alerts and one-click Tempo trace waterfalls.",
-        "Implemented runtime RAG Triad evaluation (Faithfulness, Context Relevance, Answer Relevance, hallucination detection) with live scores surfaced in the Streamlit UI.",
-        "Achieved Recall@3: 95%, Precision@3: 61.67%, MRR: 0.89 on a curated Golden QA dataset with 14 ms avg search latency and < 1 ms telemetry overhead per span.",
-        "Integrated Levenshtein-distance spelling correction and domain synonym mapping (< 1 ms overhead) to resolve subword embedding drift from misspelled queries.",
-        "Delivered student-facing evidence panels with source documents, relevance distances, and confidence indicators alongside operator-facing Grafana dashboards for trace drill-down and semantic quality gauges."
+        "Built a production-grade, privacy-safe RAG agent for Indian university admission guidance using FastAPI, Qwen 2.5 (Ollama), and a 1,176-chunk FAISS index with Sentence Transformers.",
+        "Enforced an 11-step OpenTelemetry trace contract exported to Grafana Tempo; A/B experiments showed AgentOps reduced MTTR from minutes to under 60 seconds.",
+        "Implemented runtime RAG Triad evaluation (Faithfulness, Context Relevance, Hallucination detection) and achieved Recall@3: 95%, MRR: 0.89 with < 1 ms telemetry overhead.",
+        "Delivered student-facing evidence panels and operator-facing Grafana dashboards for trace drill-down and semantic quality monitoring."
       ],
       tags: ["Python", "FastAPI", "Streamlit", "OpenTelemetry", "FAISS", "Grafana Tempo", "MySQL", "Docker", "Ollama", "Qwen 2.5", "Sentence Transformers", "RAG"]
     },
@@ -63,14 +59,24 @@ function App() {
       tags: ["BioBERT", "scispaCy", "XGBoost", "LLMs"]
     },
     {
-      title: "Personal Finance Expense Predictor",
-      subtitle: "ML Regression System",
+      title: "Campus Compass",
+      subtitle: "Lost & Found Platform",
       date: "2026",
       description: [
-        "Built an ML regression system using scikit-learn with temporal feature engineering and one-hot encoding for expense prediction.",
-        "Compared Linear Regression, Decision Tree, and Random Forest models and deployed predictions through an interactive Streamlit dashboard."
+        "Full-stack app with JWT authentication, photo uploads, and a live status board for reporting and reclaiming lost items on campus.",
+        "Designed a 5-table relational schema with 11 REST endpoints and optimised JOIN queries."
       ],
-      tags: ["scikit-learn", "Streamlit", "Regression", "Python"]
+      tags: ["Node.js", "Express.js", "MySQL", "JWT"]
+    },
+    {
+      title: "Peltier-Based Smart Face Mask",
+      subtitle: "Automated Thermal Control",
+      date: "2025",
+      description: [
+        "Designed a smart face mask integrating a Peltier module and sensors for automated temperature control.",
+        "Focused on improving user comfort under varying environmental conditions through real-time thermal regulation."
+      ],
+      tags: ["Hardware", "Sensors", "Innovation"]
     }
   ];
 
