@@ -49,9 +49,21 @@ function App() {
       tags: ["Python", "FastAPI", "Streamlit", "OpenTelemetry", "FAISS", "Grafana Tempo", "MySQL", "Docker", "Ollama", "Qwen 2.5", "Sentence Transformers", "RAG"]
     },
     {
+      title: "JPMorgan Chase & Co. Job Simulation",
+      subtitle: "Software Engineering Virtual Experience (Forage)",
+      date: "July 2026",
+      description: [
+        "Built a Spring Boot backend application through a hands-on software engineering simulation.",
+        "Integrated Apache Kafka for asynchronous transaction processing and messaging workflows.",
+        "Implemented transaction validation, persistence using Spring Data JPA with an H2 database, and external REST API integration.",
+        "Developed a REST controller exposing a GET endpoint for retrieving user account balances."
+      ],
+      tags: ["Spring Boot", "Java", "Kafka", "REST API", "JPA"]
+    },
+    {
       title: "MediMind",
       subtitle: "AI Clinical Decision Support System",
-      date: "Mar 2026",
+      date: "2026",
       description: [
         "Built an AI pipeline using BioBERT and scispaCy for clinical entity extraction and XGBoost for disease-risk prediction.",
         "Integrated LLMs for clinical report summarization and designed the pipeline for extensibility across medical specialties."
@@ -67,6 +79,17 @@ function App() {
         "Designed a 5-table relational schema with 11 REST endpoints and optimised JOIN queries."
       ],
       tags: ["Node.js", "Express.js", "MySQL", "JWT"]
+    },
+    {
+      title: "Abhaya",
+      subtitle: "Smart Emergency Safety App",
+      date: "2025",
+      description: [
+        "Tackled the absence of a fast, accessible emergency response tool for individuals in unsafe situations.",
+        "One-tap SOS alerts with real-time GPS tracking visualised on interactive Leaflet.js maps.",
+        "Live trip-sharing with guardians and crowd-sourced unsafe-zone reporting for proactive safety awareness."
+      ],
+      tags: ["HTML", "CSS", "JavaScript", "Leaflet.js"]
     },
     {
       title: "Peltier-Based Smart Face Mask",
