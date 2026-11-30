@@ -37,14 +37,20 @@ function App() {
 
   const projects = [
     {
-      title: "AgentOps & Observability",
-      subtitle: "Local Admission Information Agent",
-      date: "Ongoing",
+      title: "AgentOps & Explainability",
+      subtitle: "Local Admission Information Agent — Research Project",
+      date: "2026",
       description: [
-        "Building a fully offline RAG admission agent using Qwen via Ollama with FAISS/ChromaDB for institutional document retrieval.",
-        "Implementing agent tracing, groundedness, token usage, stage latency, Grafana/Loki monitoring, and SLO-based failure alerting."
+        "Designed and experimentally evaluated a production-grade, privacy-safe AI agent for Indian university admission guidance, with a core research focus on whether native observability (AgentOps) improves operational transparency, failure diagnosis, and deployment accountability.",
+        "Built a RAG pipeline ingesting official PDFs, CSVs, and Excel documents into a 1,176-chunk FAISS index using Sentence Transformers; orchestrated via FastAPI calling a local Qwen 2.5 LLM through Ollama.",
+        "Enforced an 11-step trace contract with a cascading span hierarchy using the OpenTelemetry Python SDK, exported via a Dockerized OTel Collector to Grafana Tempo.",
+        "Ran controlled A/B experiments showing AgentOps ON reduced MTTR from minutes/hours to under 60 seconds via automated alerts and one-click Tempo trace waterfalls.",
+        "Implemented runtime RAG Triad evaluation (Faithfulness, Context Relevance, Answer Relevance, hallucination detection) with live scores surfaced in the Streamlit UI.",
+        "Achieved Recall@3: 95%, Precision@3: 61.67%, MRR: 0.89 on a curated Golden QA dataset with 14 ms avg search latency and < 1 ms telemetry overhead per span.",
+        "Integrated Levenshtein-distance spelling correction and domain synonym mapping (< 1 ms overhead) to resolve subword embedding drift from misspelled queries.",
+        "Delivered student-facing evidence panels with source documents, relevance distances, and confidence indicators alongside operator-facing Grafana dashboards for trace drill-down and semantic quality gauges."
       ],
-      tags: ["RAG", "Qwen", "Ollama", "FAISS", "ChromaDB", "Grafana", "Loki"]
+      tags: ["Python", "FastAPI", "Streamlit", "OpenTelemetry", "FAISS", "Grafana Tempo", "MySQL", "Docker", "Ollama", "Qwen 2.5", "Sentence Transformers", "RAG"]
     },
     {
       title: "MediMind",
@@ -112,7 +118,7 @@ function App() {
                 Akshada B
               </h1>
               <p style={{ fontSize: '1.2rem', color: 'var(--text-secondary)', marginBottom: '2.5rem', maxWidth: '600px' }}>
-                Computer Science undergraduate focused on AI/ML and intelligent software systems, with hands-on experience building RAG pipelines, LLM applications, machine learning models, and backend services. Skilled in Python, Java, vector databases, LLM tooling, and observability, with a strong interest in reliable AI systems.
+                Computer Science undergraduate specialising in AI/ML and intelligent software systems. Experienced in building production-grade RAG pipelines with observability-first design, LLM applications, ML models, and backend services. Proficient in Python, FastAPI, vector databases, OpenTelemetry, and distributed tracing, with a research interest in AgentOps, explainability, and reliable AI systems.
               </p>
               <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
                 <a href="#projects" onClick={(e) => { e.preventDefault(); scrollTo('projects'); }} className="btn btn-primary">
@@ -178,15 +184,15 @@ function App() {
               </div>
               <div className="glass-panel">
                 <h3 style={{ marginBottom: '1rem', borderBottom: '1px solid var(--border-color)', paddingBottom: '0.5rem' }}>AI/ML</h3>
-                <p style={{ color: 'var(--text-secondary)' }}>RAG, LLMs, Qwen, Ollama, scikit-learn, BioBERT, scispaCy, XGBoost, NLP</p>
+                <p style={{ color: 'var(--text-secondary)' }}>RAG, LLMs, Qwen 2.5, Ollama, Sentence Transformers, scikit-learn, BioBERT, scispaCy, XGBoost, NLP</p>
               </div>
               <div className="glass-panel">
-                <h3 style={{ marginBottom: '1rem', borderBottom: '1px solid var(--border-color)', paddingBottom: '0.5rem' }}>AI Infrastructure</h3>
-                <p style={{ color: 'var(--text-secondary)' }}>FAISS, ChromaDB, OpenTelemetry, Grafana, Loki, Streamlit</p>
+                <h3 style={{ marginBottom: '1rem', borderBottom: '1px solid var(--border-color)', paddingBottom: '0.5rem' }}>AI Infrastructure & Observability</h3>
+                <p style={{ color: 'var(--text-secondary)' }}>FAISS, ChromaDB, OpenTelemetry, Grafana Tempo, Loki, Docker, Streamlit</p>
               </div>
               <div className="glass-panel">
-                <h3 style={{ marginBottom: '1rem', borderBottom: '1px solid var(--border-color)', paddingBottom: '0.5rem' }}>Backend</h3>
-                <p style={{ color: 'var(--text-secondary)' }}>Spring Boot, Node.js, Express.js, REST APIs, Apache Kafka</p>
+                <h3 style={{ marginBottom: '1rem', borderBottom: '1px solid var(--border-color)', paddingBottom: '0.5rem' }}>Backend & APIs</h3>
+                <p style={{ color: 'var(--text-secondary)' }}>FastAPI, Spring Boot, Node.js, Express.js, REST APIs, Apache Kafka</p>
               </div>
               <div className="glass-panel" style={{ gridColumn: '1 / -1' }}>
                 <h3 style={{ marginBottom: '1rem', borderBottom: '1px solid var(--border-color)', paddingBottom: '0.5rem' }}>Data, Tools & Core Concepts</h3>
